@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUSTAVO ZANSAVIO // PROTOCOLO_TI</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Linhas de Scanline e Ruído de Interface Cyberpunk -->
+    <div class="scanlines"></div>
+
+    <!-- Cursor customizado inteligente -->
+    <div class="custom-cursor"></div>
+
+    <header>
+        <div class="logo">OPERADOR: <span class="glitch" data-text="G.ZANSAVIO">G.ZANSAVIO</span></div>
+        <div class="system-status">SISTEMA: <span id="status-text">ESCANEANDO INTRUSO...</span></div>
+    </header>
+
+    <main>
+        <!-- Terminal Lateral Inteligente (O Narrador Sarcástico) -->
+        <section class="terminal-side">
+            <div class="terminal-header">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="terminal-title">LOG_DE_SISTEMA.sys</span>
+            </div>
+            <div class="terminal-body" id="terminal-log">
+                <p class="system-output">> Inicializando criptografia do portfólio...</p>
+                <p class="system-output">> Usuário detectado. Carregando dados confidenciais de Gustavo Zansavio...</p>
+            </div>
+        </section>
+
+        <!-- Área de Conteúdo / O Jogo Psicológico -->
+        <section class="content-area">
+            
+            <!-- SEÇÃO 1: QUEM É GUSTAVO? (Sobre) -->
+            <section class="step-section active" id="sobre" data-step="1">
+                <div class="step-number">01 // IDENTIFICAÇÃO DO SUJEITO</div>
+                <h2>Apenas 16 anos, mas já compilo códigos enquanto você dorme.</h2>
+                <p class="description">
+                    Prazer, **Gustavo Zansavio**. Atualmente na versão 16.0 da vida real, navegando pelo submundo do 2º ano do Ensino Médio Técnico em TI. Enquanto a maioria das pessoas da minha idade está discutindo dancinha de aplicativo, eu estou tentando entender por que o código que funcionava ontem decidiu quebrar hoje. 
+                </p>
+                <button class="next-btn" onclick="validateStep(1)">
+                    <span class="btn-text">Verificar se há algo útil aqui dentro</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </section>
+
+            <!-- SEÇÃO 2: EXPERIÊNCIA / PALESTRA (O diferencial) -->
+            <section class="step-section locked" id="experiencia" data-step="2">
+                <div class="step-number">02 // ARQUIVO DE EXPANSÃO MENTAL</div>
+                <h2>Conexão Unicamp estabelecida.</h2>
+                <p class="description">
+                    "Atualmente trabalhando?" Não. Meu emprego em tempo integral é absorver conhecimento antes que as IAs dominem o mundo. Recentemente estive em uma palestra sobre Tecnologia da Informação na **Unicamp**. Sim, aquela faculdade gigante que você provavelmente sonha em passar. Fui lá ver de perto o futuro da TI para garantir que meu código seja melhor que o seu daqui a alguns anos.
+                </p>
+                <div class="badge-unicamp">
+                    <span class="icon">⚡</span> [EVENTO_LOGADO]: Palestra de TI / Visão de Futuro Avançada.
+                </div>
+                <button class="next-btn" onclick="validateStep(2)">
+                    <span class="btn-text">Seu cérebro aguenta a próxima seção?</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </section>
+
+            <!-- SEÇÃO 3: HABILIDADES (As armas) -->
+            <section class="step-section locked" id="habilidades" data-step="3">
+                <div class="step-number">03 // CAIXA DE FERRAMENTAS DO TÉCNICO</div>
+                <h2>O que eu faço no Técnico de TI (além de passar raiva):</h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="logica">
+                        <h3>Lógica de Programação</h3>
+                        <p>Resolver problemas que eu mesmo criei de forma elegante.</p>
+                    </div>
+                    <div class="skill-card" data-skill="web">
+                        <h3>Desenvolvimento Web</h3>
+                        <p>Criar sites tão rápidos e limpos que fazem sua internet parecer boa.</p>
+                    </div>
+                    <div class="skill-card" data-skill="hardware">
+                        <h3>Sistemas e Infraestrutura</h3>
+                        <p>Entender o que acontece por baixo do capô do computador.</p>
+                    </div>
+                </div>
+
+                <button class="next-btn" onclick="validateStep(3)">
+                    <span class="btn-text">Ir para o teste de iniciativa final</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </section>
+
+            <!-- SEÇÃO 4: CONTATO -->
+            <section class="step-section locked" id="contato" data-step="4">
+                <div class="step-number">04 // FIM DO TESTE DE APTIDÃO</div>
+                <h2>Surpreendente. Você chegou ao final sem fechar a aba.</h2>
+                <p class="description">Se você tem um projeto foda, uma vaga de estágio que preste para um jovem talento de TI, ou só quer falar de tecnologia, mande um sinal antes que o sistema mude as chaves de criptografia.</p>
+                
+                <div class="contact-trigger">
+                    <a href="mailto:seu-email@dominio.com" class="huge-email-link">zansaviogustavo@gmail.com</a>
+                </div>
+            </section>
+
+        </section>
+    </main>
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
